@@ -8,7 +8,7 @@ i've been doing full-stack development for quiet some time now. helped multiple 
 -   <details>
     <summary>Meet Leo, the boss. I just pay the bills 🐾</summary>
 
-    <img src="https://storage.pixly.sh/uploads/a3071157-2ac4-4e16-8fd4-7879f3ed0b40-leo.jpg" width="350" />
+    <img src="https://storage.procd.cc/uploads/a3071157-2ac4-4e16-8fd4-7879f3ed0b40-leo.jpg" width="350" />
 
     </details>
 
