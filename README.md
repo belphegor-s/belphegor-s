@@ -1,6 +1,6 @@
 # yo! i'm ayush
 
-full-stack dev from kanpur, india. i've helped a few startups build and scale their web apps and backends. the rest of the time i make my own things.
+full-stack dev from india. i've helped a few startups build and scale their web apps and backends. the rest of the time i make my own things.
 
 ### things i made
 
