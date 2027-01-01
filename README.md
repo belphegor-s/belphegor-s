@@ -18,7 +18,7 @@ typescript, python, react, next.js, node, postgres, redis, docker, aws, cloudfla
 
 ### say hi
 
-[ayushsharma.me](https://ayushsharma.me) · [hello@ayushsharma.me](mailto:hello@ayushsharma.me) · [linkedin](https://www.linkedin.com/in/ayush-sharma-2802) · [x](https://x.com/sharma_0502)
+[ayushsharma.me](https://ayushsharma.me) · [ayush2162002@gmail.com](mailto:ayush2162002@gmail.com) · [linkedin](https://www.linkedin.com/in/ayush-sharma-2802) · [x](https://x.com/sharma_0502)
 
 <details>
 <summary>meet leo, the boss. i just pay the bills 🐾</summary>
