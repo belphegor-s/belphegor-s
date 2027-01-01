@@ -4,7 +4,8 @@ full-stack dev from india. i've helped a few startups build and scale their web 
 
 ### things i made
 
-- [**pluck**](https://pluck.procd.cc) gives a model the page, not the html
+- [**pluck**](https://pluck.procd.cc) gives a model the page, not the html. also a [chrome extension](https://pluck.procd.cc/extension)
+- [**copyable**](https://copyable.procd.cc) is a chrome extension that copies text from anything on your screen
 - [**huddle**](https://huddle.procd.cc) is team chat you run yourself
 - [**knox**](https://knox.procd.cc) is an ide that runs in your browser tab
 - [**transcoder**](https://transcode.procd.cc) turns any video into adaptive hls, up to 4k
