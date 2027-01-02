@@ -1,7 +1,5 @@
 # yo! i'm ayush
 
-<img src="mitsuri.svg" alt="mitsuri kanroji" width="210" align="right">
-
 full-stack dev from india. i've helped a few startups build and scale their web apps and backends. the rest of the time i make my own things.
 
 ### things i made
